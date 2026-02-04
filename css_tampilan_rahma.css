@@ -1,0 +1,82 @@
+        table, tr, td, th {
+            border : 1px black solid;
+            border-collapse : collapse;
+            padding : 10px;
+        }
+
+        th{
+            background-color : rgb(223, 197, 247);
+        }
+
+        h3,
+        h2,
+        p{
+            text-align: center;
+        }
+
+        .container {
+            background: #fff;
+            padding: 20px;
+            max-width: 500px;
+            margin: auto;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+         input[type="submit"] {
+            margin-top: 10px;
+            padding: 10px;
+            width: 35%;
+            background-color:rgb(183, 153, 212);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: rgb(95, 58, 129);
+            padding: 15px;
+            width: 36%;
+        }
+
+        .buttonKecil {
+            padding: 7px;
+            background-color:rgb(183, 153, 212);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            
+        }
+
+        .buttonKecil:hover{
+            background-color: rgb(95, 58, 129);
+           
+        }
+
+        .buttonKecilH {
+            padding: 7px;
+            background-color:rgb(255, 130, 130);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .buttonKecilP {
+            padding: 7px;
+            background-color:rgb(130, 209, 255);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .buttonKecilH:hover{
+            background-color: rgb(192, 59, 59);
+        }
